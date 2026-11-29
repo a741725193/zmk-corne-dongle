@@ -7,7 +7,9 @@ include:
     artifact-name: eyeslash_corne_central_dongle_oled
   - board: nice_nano//zmk
     shield: eyeslash_corne_peripheral_left nice_view_custom
+    artifact-name: eyeslash_corne_peripheral_left
   - board: nice_nano//zmk
     shield: eyeslash_corne_peripheral_right nice_view_custom
+    artifact-name: eyeslash_corne_peripheral_right
   - board: nice_nano//zmk
     shield: settings_reset
