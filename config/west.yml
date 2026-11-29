@@ -1,31 +1,56 @@
 manifest:
+  version: 1.2
+  defaults:
+    remote: cormoran
+    revision: main
   remotes:
     - name: cormoran
       url-base: https://github.com/cormoran
-    - name: gpeye
-      url-base: https://github.com/GPeye
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
     - name: tokyo2006
       url-base: https://github.com/tokyo2006
-    - name: englmaxi
-      url-base: https://github.com/englmaxi
   projects:
     - name: zmk
       remote: cormoran
-      revision: v0.3-branch+dya
+      revision: main+dya
       import: app/west.yml
+      clone-depth: 1
+    - name: zephyr
+      remote: cormoran
+      revision: v4.1.0+zmk-fixes+nrf-half-duplex-uart
+      clone-depth: 1
+      import:
+        name-blocklist:
+          - ci-tools
+          - hal_altera
+          - hal_cypress
+          - hal_infineon
+          - hal_microchip
+          - hal_nxp
+          - hal_openisa
+          - hal_xtensa
+          - hal_st
+          - hal_ti
+          - loramac-node
+          - mcuboot
+          - mcumgr
+          - net-tools
+          - openthread
+          - edtt
+          - trusted-firmware-m
+          - chre
+
+    # ---- DYA Studio feature modules ----
     - name: zmk-behavior-runtime-sensor-rotate
-      remote: cormoran
-      revision: zmk-v0.3.0.0
+      import: true
     - name: zmk-module-ble-management
-      remote: cormoran
-      revision: zmk-v0.3.0.0
+      import: true
     - name: zmk-module-battery-history
-      remote: cormoran
-      revision: main
     - name: zmk-module-settings-rpc
-      remote: cormoran
-      revision: zmk-v0.3.0.0
+      import: true
     - name: zmk-module-runtime-input-processor
+<<<<<<< Updated upstream
       remote: cormoran
       revision: zmk-v0.3.0.0
     - name: hammerbeam-slideshow
@@ -34,8 +59,15 @@ manifest:
     - name: prospector-zmk-module
       remote: tokyo2006
       revision: main
+=======
+      import: true
+    - name: zmk-feature-custom-settings
+      import: true
+
+    # ---- Display ----
+    # 4.1 / LVGL 9 port of the dongle status screen (side="central" OLED).
+>>>>>>> Stashed changes
     - name: zmk-dongle-display
-      remote: englmaxi
-      revision: v0.3
+      remote: tokyo2006
   self:
     path: config
