@@ -1,0 +1,7 @@
+file_format: "1"
+id: nice_view_custom
+name: nice!view (Hammerbeam slideshow)
+type: shield
+requires: [pro_micro]
+features:
+  - display
