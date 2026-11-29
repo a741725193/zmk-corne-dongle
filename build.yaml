@@ -6,10 +6,10 @@ include:
     cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: eyeslash_corne_central_dongle_oled
   - board: nice_nano//zmk
-    shield: eyeslash_corne_peripheral_left nice_view_custom
+    shield: eyeslash_corne_peripheral_left nice_view
     artifact-name: eyeslash_corne_peripheral_left
   - board: nice_nano//zmk
-    shield: eyeslash_corne_peripheral_right nice_view_custom
+    shield: eyeslash_corne_peripheral_right nice_view
     artifact-name: eyeslash_corne_peripheral_right
   - board: nice_nano//zmk
     shield: settings_reset
