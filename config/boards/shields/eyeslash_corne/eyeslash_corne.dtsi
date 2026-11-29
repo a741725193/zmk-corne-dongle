@@ -45,6 +45,8 @@
     kscan0: kscan {
         wakeup-source;
         diode-direction = "col2row";
+        debounce-press-ms = <8>;
+        debounce-release-ms = <8>;
     };
     
     EXT_POWER {
