@@ -50,23 +50,12 @@ manifest:
     - name: zmk-module-settings-rpc
       import: true
     - name: zmk-module-runtime-input-processor
-<<<<<<< Updated upstream
-      remote: cormoran
-      revision: zmk-v0.3.0.0
-    - name: hammerbeam-slideshow
-      remote: gpeye
-      revision: main
-    - name: prospector-zmk-module
-      remote: tokyo2006
-      revision: main
-=======
       import: true
     - name: zmk-feature-custom-settings
       import: true
 
     # ---- Display ----
-    # 4.1 / LVGL 9 port of the dongle status screen (side="central" OLED).
->>>>>>> Stashed changes
+    # 4.1 / LVGL 9 port of the dongle status screen (central-side OLED).
     - name: zmk-dongle-display
       remote: tokyo2006
   self:
