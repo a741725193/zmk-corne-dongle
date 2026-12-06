@@ -53,6 +53,12 @@ manifest:
       import: true
     - name: zmk-feature-custom-settings
       import: true
+    - name: zmk-feature-runtime-macro
+      import: true
+    - name: zmk-feature-runtime-combo
+      import: true
+    - name: zmk-feature-runtime-tapdance
+      import: true
 
     # ---- Display ----
     # 4.1 / LVGL 9 port of the dongle status screen (central-side OLED).
